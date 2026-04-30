@@ -1,0 +1,28 @@
+3D 小绣模型接入说明
+
+本版本已经把“小绣导览”页面中间的 2D 人物替换为真正的 GLB 3D 模型。
+
+核心文件路径：
+assets/model/xiaoxiu.glb
+
+页面效果：
+1. 自动加载 3D 小绣模型
+2. 支持鼠标拖动旋转
+3. 支持手机手指拖动旋转
+4. 默认自动缓慢旋转
+5. 带加载动画、地面柔和阴影和 3D 操作提示
+6. 保留原来的背景、左右信息卡、热点和底部 6 个按钮
+
+上传 GitHub 时必须确认：
+index.html
+style.css
+script.js
+assets/
+
+其中 assets/model/xiaoxiu.glb 必须一起上传，否则模型不会显示。
+
+如果打开页面显示“3D 组件未加载”：
+说明浏览器没有成功加载 model-viewer 组件，刷新页面或稍后再试即可。
+
+如果显示“3D 模型暂未加载成功”：
+请检查 GitHub 仓库里是否有 assets/model/xiaoxiu.glb。
